@@ -39,7 +39,7 @@ To build a successful career in Investment Banking by continuously improving my 
 
 🤝 Connect With Me
 
-🔗 LinkedIn Profile
+🔗 LinkedIn Profile: https://www.linkedin.com/in/ankita-dhumal-6432a830a?utm_source=share_via&utm_content=profile&utm_medium=member_ios
 
 📧 Email: ankitadhumal1107@gmail.com
 
