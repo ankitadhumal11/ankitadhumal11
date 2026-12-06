@@ -1,16 +1,48 @@
-## Hi there 👋
+👋 Hi, I’m Ankita Dhumal
 
-<!--
-**ankitadhumal11/ankitadhumal11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Investment Banking Professional | Finance Enthusiast
 
-Here are some ideas to get you started:
+Welcome to my GitHub Profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I’m a B.Com graduate with a strong interest in Finance, Financial Markets, and Investment Banking. I am continuously learning and developing my knowledge of financial services and investment banking operations.
+
+👩‍💻 About Me
+
+* 🎓 Bachelor of Commerce (B.Com)
+* 💼 Aspiring Investment Banking Professional
+* 📚 Currently learning Investment Banking Operations
+* 🌱 Interested in Financial Markets and Financial Services
+* 📍 Pune, Maharashtra, India
+
+📊 Knowledge Areas
+
+* Financial Markets
+* Equity and Debt Instruments
+* Fixed Income Securities
+* Trade Life Cycle
+* Trade Settlement
+* KYC and Compliance
+* Corporate Actions
+* Position Reconciliation
+
+💡 Skills
+
+* Analytical Thinking
+* Problem Solving
+* Communication Skills
+* Attention to Detail
+* Quick Learning
+
+🎯 Career Objective
+
+To build a successful career in Investment Banking by continuously improving my financial knowledge, analytical abilities, and professional skills.
+
+🤝 Connect With Me
+
+🔗 LinkedIn Profile
+
+📧 Email: ankitadhumal1107@gmail.com
+
+⸻
+
+⭐ Thank you for visiting my profile!
